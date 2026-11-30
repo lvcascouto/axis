@@ -1,7 +1,11 @@
 <div align="center">
 
 <p>
-  <img src="public/assets/svg/axis-icon.svg" width="130" alt="AXIS icon" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis-icon-light.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis-icon-dark.svg" />
+    <img src="public/assets/svg/axis-icon-dark.svg" width="130" alt="AXIS icon" />
+  </picture>
   <br><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis-wordmark-light.svg" />

@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="public/assets/favicon/favicon.svg" width="130" height="130" alt="AXIS logo"/>
-
-# AXIS
-
-**A modular Front-End foundation built with Vite, Sass and JavaScript for structuring and scaling web projects**
+<p>
+  <img src="public/assets/svg/axis-icon.svg" width="130" alt="AXIS icon" />
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis-wordmark-light.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis-wordmark.svg" />
+    <img src="public/assets/svg/axis-wordmark.svg" width="200" alt="AXIS — Frontend Foundation" />
+  </picture>
+</p>
 
 _Structure first. Define the identity. Code faster._
 

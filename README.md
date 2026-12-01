@@ -10,7 +10,7 @@
   </picture>
 </p>
 
-_Structure first. Define the identity. Code faster._
+_Structure first. Identity second. Code faster._
 
 [![Version](https://img.shields.io/badge/version-3.0.0-e8e4de?style=flat-square&labelColor=10b981&color=1c1b2e)](https://github.com/lvcascouto/axis/releases)&nbsp;
 [![Template](https://img.shields.io/badge/template-ready-e8e4de?style=flat-square&labelColor=3437e6&color=1c1b2e)](https://github.com/lvcascouto/axis/generate)&nbsp;

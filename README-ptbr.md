@@ -10,7 +10,7 @@
   </picture>
 </p>
 
-_Estruture primeiro. Defina a identidade. Code com mais velocidade._
+_Estruture primeiro. Defina a identidade. Code com mais agilidade._
 
 [![Versão](https://img.shields.io/badge/versão-3.0.0-e8e4de?style=flat-square&labelColor=10b981&color=1c1b2e)](https://github.com/lvcascouto/axis/releases)&nbsp;
 [![Template](https://img.shields.io/badge/template-ready-e8e4de?style=flat-square&labelColor=3437e6&color=1c1b2e)](https://github.com/lvcascouto/axis/generate)&nbsp;

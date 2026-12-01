@@ -2,15 +2,15 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis-icon-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis-icon-light.svg" />
-    <img src="public/assets/svg/axis-icon-dark.svg" width="130" alt="AXIS icon" />
+    <source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis/axis-icon-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis/axis-icon.svg" />
+    <img src="public/assets/svg/axis/axis-icon.svg" width="130" alt="AXIS icon" />
   </picture>
   <br><br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis-wordmark-light.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis-wordmark.svg" />
-    <img src="public/assets/svg/axis-wordmark.svg" width="200" alt="AXIS — Frontend Foundation" />
+    <source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis/axis-wordmark-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis/axis-wordmark.svg" />
+    <img src="public/assets/svg/axis/axis-wordmark.svg" width="200" alt="AXIS — Frontend Foundation" />
   </picture>
 </p>
 

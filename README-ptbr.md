@@ -1,10 +1,18 @@
 <div align="center">
 
-<img src="public/assets/favicon/favicon.svg" width="130" height="130" alt="AXIS logo"/>
-
-# AXIS
-
-**Uma fundação Front-End modular construída com Vite, Sass e JavaScript para estruturar e escalar projetos web**
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis/axis-icon-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis/axis-icon.svg" />
+    <img src="public/assets/svg/axis/axis-icon.svg" width="130" alt="AXIS icon" />
+  </picture>
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis/axis-wordmark-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis/axis-wordmark.svg" />
+    <img src="public/assets/svg/axis/axis-wordmark.svg" width="200" alt="AXIS — Frontend Foundation" />
+  </picture>
+</p>
 
 _Estruture primeiro. Defina a identidade. Code com mais velocidade._
 

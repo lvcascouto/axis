@@ -1,14 +1,6 @@
 <div align="center">
 
-<p>
-  <img src="public/assets/svg/axis/axis-icon.svg" width="130" alt="AXIS icon" />
-  <br><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis/axis-wordmark-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis/axis-wordmark.svg" />
-    <img src="public/assets/svg/axis/axis-wordmark.svg" width="200" alt="AXIS — Frontend Foundation" />
-  </picture>
-</p>
+<img src="public/assets/svg/axis/axis-icon.svg" width="130" alt="AXIS icon" /><br><picture><source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis/axis-wordmark-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis/axis-wordmark.svg" /><img src="public/assets/svg/axis/axis-wordmark.svg" width="170" height="80" alt="AXIS — Frontend Foundation" /></picture> 
 
 _Structure first. Identity second. Code faster._
 

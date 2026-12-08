@@ -1,12 +1,13 @@
 <div align="center">
 
-<img src="public/assets/svg/axis/axis-icon.svg" width="130" alt="AXIS icon" /><br><picture><source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis/axis-wordmark-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis/axis-wordmark.svg" /><img src="public/assets/svg/axis/axis-wordmark.svg" width="170" height="80" alt="AXIS — Frontend Foundation" /></picture> 
+<img src="public/assets/svg/axis/axis-icon.svg" width="130" alt="AXIS icon" /><br><picture><source media="(prefers-color-scheme: dark)" srcset="public/assets/svg/axis/axis-wordmark-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="public/assets/svg/axis/axis-wordmark.svg" /><img src="public/assets/svg/axis/axis-wordmark.svg" width="170" height="60" alt="AXIS — Frontend Foundation" /></picture> 
 
 _Structure first. Identity second. Code faster._
 
 [![Version](https://img.shields.io/badge/version-3.0.0-e8e4de?style=flat-square&labelColor=10b981&color=1c1b2e)](https://github.com/lvcascouto/axis/releases)&nbsp;
 [![Template](https://img.shields.io/badge/template-ready-e8e4de?style=flat-square&labelColor=3437e6&color=1c1b2e)](https://github.com/lvcascouto/axis/generate)&nbsp;
-[![License](https://img.shields.io/badge/license-MIT-e8e4de?style=flat-square&labelColor=ef4444&color=1c1b2e)](https://github.com/lvcascouto/axis/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-e8e4de?style=flat-square&labelColor=ef4444&color=1c1b2e)](https://github.com/lvcascouto/axis/blob/main/LICENSE)&nbsp;
+![GitHub Repo stars](https://img.shields.io/github/stars/lvcascouto/axis?style=social)
 
 🇧🇷 [Ler em Português](./README-ptbr.md)
 
@@ -603,16 +604,14 @@ MIT License — © 2026 Lucas Couto
 
 See the [LICENSE](./LICENSE) file for details.
 
-<br>
-<br>
-<br>
+---
 
 <div align="center">
+  
+###### `</>` ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ
 
-`</>`
-
-**AXIS // Front-End Foundation**
-
-Developed by [**ʟᴜᴄᴀꜱ ᴄᴏᴜᴛᴏ**](https://github.com/lvcascouto)
+**ʟᴜᴄᴀꜱ ᴄᴏᴅᴇ // ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ꜱᴛᴜᴅɪᴏ**
+<br>
+<sub>ꜱᴛᴜᴅɪᴏ · <a href="https://lvcascode.com.br">lvcascode.com.br</a> &emsp; ɪɴꜱᴛᴀ · <a href="https://instagram.com/lucascode.studio">@lucascode.studio</a> &emsp; ʟɪɴᴋᴇᴅɪɴ · <a href="https://linkedin.com/in/lucascouto-dev">in/lucascouto-dev</a></sub>
 
 </div>

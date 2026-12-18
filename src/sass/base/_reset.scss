@@ -1,27 +1,25 @@
-// ===================================================
+// ========================================================
 // AXIS ▪︎ RESET
 // Low-level structural normalization
-// ===================================================
+// ========================================================
 
-// == Box-sizing & Spacing Reset ==
+// BOX MODEL RESET
 *,
 *::before,
-*::after { 
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+*::after {
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
 }
 
-// == Text scale normalization ==
+// TEXT SIZE ADJUSTMENT
 html {
-  -webkit-text-size-adjust: 100%; // Safari, Chrome, Android
-  -moz-text-size-adjust: 100%;    // Firefox
-  -ms-text-size-adjust: 100%;     // IE/Edge
-  text-size-adjust: 100%;
-  scroll-behavior: smooth;
+   -webkit-text-size-adjust: 100%; // Safari, Chrome, Android
+   -moz-text-size-adjust: 100%; // Firefox
+   -ms-text-size-adjust: 100%; // IE/Edge
+   text-size-adjust: 100%;
 }
 
-// == List Reset ==
-ul, ol { 
-  list-style: none; 
-}
+// LIST RESET
+ul,
+ol { list-style: none; }

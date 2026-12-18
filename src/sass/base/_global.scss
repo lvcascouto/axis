@@ -1,45 +1,54 @@
 @use "../abstracts/mixins" as mix;
 
-// ===================================================
+// ========================================================
 // AXIS ▪︎ GLOBAL BASE STYLES
 // Element-level normalization and document defaults
-// ===================================================
+// ========================================================
 
-// == Accessibility ==
-* {
-  // Reliable focus indicator for keyboard navigation
-  &:focus-visible { @include mix.focus-ring(); }
-  &:focus:not(:focus-visible) { outline: none; } 
-}
+// DOCUMENT DEFAULTS
+html { scroll-behavior: smooth; }
 
-// Reduced Motion
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-}
-
-// == Document Defaults ==
 body {
-  min-height: 100vh;
-  min-height: 100dvh;
-  overflow-wrap: break-word;
+   min-height: auto;
+   overflow-wrap: break-word;
 }
 
-// == Media Defaults ==
-img, picture, video, canvas, svg {
-  display: block;
-  max-width: 100%;
-  height: auto;
+// MEDIA DEFAULTS
+img,
+picture,
+video,
+canvas,
+svg {
+   display: block;
+   max-width: 100%;
+   height: auto;
 }
 
-// == Form & Interactive Defaults ==
-button, input, textarea, select, a {
-  font: inherit;
-  color: inherit;
+// FORM & INTERACTIVE ELEMENTS
+button,
+input,
+textarea,
+select,
+a {
+   font: inherit;
+   color: inherit;
+}
+
+// FOCUS STATES
+* {
+   // Reliable focus indicator for keyboard navigation
+   &:focus-visible { @include mix.focus-ring(); }
+   &:focus:not(:focus-visible) { outline: none; }
+}
+
+// REDUCED MOTION
+@media (prefers-reduced-motion: reduce) {
+   *,
+   *::before,
+   *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+   }
 }

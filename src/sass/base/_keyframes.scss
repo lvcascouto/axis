@@ -1,30 +1,30 @@
 @use "../abstracts/tokens" as token;
 
-// ===================================================
+// ========================================================
 // AXIS ▪︎ GLOBAL KEYFRAMES
-// Fundamental animation instructions for UI interactions
-// ===================================================
+// Defines reusable keyframe animations for interface motion
+// ========================================================
 
-// == Fade ==
+// FADE IN
 @keyframes fade-in {
-  from { opacity: token.$opacity-0; }
-  to   { opacity: token.$opacity-100; }
+   from { opacity: token.$opacity-0; }
+   to   { opacity: token.$opacity-100; }
 }
 
-// == Slide & Fade ==
+// SLIDE UP & FADE
 @keyframes slide-up {
-  from {
-    opacity: token.$opacity-0;
-    transform: translateY(token.$space-16);
-  }
-  to {
-    opacity: token.$opacity-100;
-    transform: translateY(token.$space-0);
-  }
+   from {
+      opacity: token.$opacity-0;
+      transform: translateY(token.$space-16);
+   }
+   to {
+      opacity: token.$opacity-100;
+      transform: translateY(token.$space-0);
+   }
 }
 
-// == Spin ==
+// SPIN
 @keyframes spin {
-  from { transform: rotate(0deg); }
-  to   { transform: rotate(360deg); }
+   from { transform: rotate(0deg); }
+   to   { transform: rotate(360deg); }
 }

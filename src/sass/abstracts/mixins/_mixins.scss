@@ -2,108 +2,111 @@
 @use "../functions" as fn;
 @use "sass:map";
 
-// ===================================================
+// ========================================================
 // AXIS ▪︎ CORE MIXINS
-// ===================================================
+// Provides reusable layout, responsive and interface helpers
+// ========================================================
 
-// == Layout ▪︎ Container ==
-@mixin container( $max-width: map.get(token.$container-sizes, xxl) ) {
-  width: 100%;
-  max-width: $max-width;
-  padding-inline: token.$gutter;
-  margin-inline: auto;
+// LAYOUT ▪︎ CONTAINER
+@mixin container($max-width: map.get(token.$container-sizes, xxl)) {
+   width: 100%;
+   max-width: $max-width;
+   padding-inline: token.$gutter;
+   margin-inline: auto;
 }
 
-// == Layout ▪︎ Position Absolute Center ==
+// LAYOUT ▪︎ ABSOLUTE CENTER
 @mixin absolute-center {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
 }
 
-// == Layout ▪︎ Flex ==
-@mixin flex( $direction: null, $justify: null, $align: null, $gap: null ) {
-  display: flex;
+// LAYOUT ▪︎ FLEX
+@mixin flex($direction: null, $justify: null, $align: null, $gap: null) {
+   display: flex;
 
-  @if $direction { flex-direction: $direction; }
-  @if $justify { justify-content: $justify; }
-  @if $align { align-items: $align; }
-  @if $gap { gap: $gap; }
+   @if $direction { flex-direction: $direction; }
+   @if $justify { justify-content: $justify; }
+   @if $align { align-items: $align; }
+   @if $gap { gap: $gap; }
 }
 
-// == Layout ▪︎ Grid (Fixed Columns) ==
-@mixin grid( $cols: 1, $gap: token.$gutter ) {
-  display: grid;
-  grid-template-columns: repeat($cols, 1fr);
-  gap: $gap;
+// LAYOUT ▪︎ GRID
+@mixin grid($cols: 1, $gap: token.$gutter) {
+   display: grid;
+   grid-template-columns: repeat($cols, 1fr);
+   gap: $gap;
 }
 
-// == Layout ▪︎ Grid Auto (Responsive) ==
-@mixin grid-auto( $min: 280px, $gap: token.$gutter ) {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, $min), 1fr));
-  gap: $gap;
+// LAYOUT ▪︎ AUTO GRID
+@mixin grid-auto($min: 280px, $gap: token.$gutter) {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(min(100%, $min), 1fr));
+   gap: $gap;
 }
 
-// == Breakpoints ▪︎ Media Queries ==
-// ---------------------------------------------------
-// respond()    → flow down (max-width)
-// respond-up() → flow up (min-width)
-// ---------------------------------------------------
+// RESPONSIVE ▪︎ BREAKPOINTS
+// --------------------------------------------------------
+// respond()    → below the breakpoint (width < value)
+// respond-up() → at and above the breakpoint (width >= value)
+// --------------------------------------------------------
 @mixin respond($breakpoint) {
-  $value: fn.bp($breakpoint);
-  @media (width < $value) {
-    @content;
-  }
+   $value: fn.bp($breakpoint);
+   @media (width < $value) {
+      @content;
+   }
 }
 
 @mixin respond-up($breakpoint) {
-  $value: fn.bp($breakpoint);
-  @media (width >= $value) {
-    @content;
-  }
+   $value: fn.bp($breakpoint);
+   @media (width >= $value) {
+      @content;
+   }
 }
 
-// == Accessibility ▪︎ Visually Hidden ==
+// ACCESSIBILITY ▪︎ VISUALLY HIDDEN
 @mixin visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  white-space: nowrap;
-  clip: rect(0 0 0 0);
-  border: 0;
+   position: absolute;
+   width: 1px;
+   height: 1px;
+   padding: 0;
+   margin: -1px;
+   overflow: hidden;
+   white-space: nowrap;
+   clip: rect(0 0 0 0);
+   border: 0;
 }
 
-// == Interaction ▪︎ Focus Ring ==
+// INTERACTION ▪︎ FOCUS RING
 // ---------------------------------------------------
-// Ex: @include focus-ring()                  → accent
-//     @include focus-ring(token.$red-500)    → error
-//     @include focus-ring(currentColor, 4px) → larger offset
+// Examples:
+// @include focus-ring()                  → default accent
+// @include focus-ring(token.$red-500)    → custom color
+// @include focus-ring(currentColor, 4px) → custom offset
 // ---------------------------------------------------
 @mixin focus-ring($color: token.$blue-500, $offset: 4px, $radius: 4px) {
-  outline: 2px solid $color;
-  outline-offset: $offset;
-  border-radius: $radius;
+   outline: 2px solid $color;
+   outline-offset: $offset;
+   border-radius: $radius;
 }
 
-// == Typography ▪︎ Text Truncation ==
+// TYPOGRAPHY ▪︎ TEXT TRUNCATION
 // ---------------------------------------------------
-// Ex: @include truncate()   → single line
-//     @include truncate(3)  → multi-line (3 lines)
+// Examples:
+// @include truncate()  → single line
+// @include truncate(3) → maximum of three lines
 // ---------------------------------------------------
 @mixin truncate($lines: 1) {
-  overflow: hidden;
-  text-overflow: ellipsis;
+   overflow: hidden;
+   text-overflow: ellipsis;
 
-  @if $lines == 1 {
-    white-space: nowrap;
-  } @else {
-    display: -webkit-box;
-    -webkit-line-clamp: $lines;
-    -webkit-box-orient: vertical;
-  }
+   @if $lines == 1 {
+      white-space: nowrap;
+   } @else {
+      display: -webkit-box;
+      -webkit-line-clamp: $lines;
+      -webkit-box-orient: vertical;
+   }
 }

@@ -1,17 +1,42 @@
-// ===================================================
+// ========================================================
 // AXIS ▪︎ MAIN JS ENTRY POINT
-// Acts as the bundler master, importing all JS modules
-// and the Sass architecture to be processed by Vite.
-// ===================================================
+// Centralizes application imports and initialization
+// ========================================================
+
+// ARCHITECTURE
+// --------------------------------------------------------
+// base/          Global behaviors and utilities
+// components/    UI component interactions
+// core/          Core application logic
+// integrations/  Third-party service integrations
+// modules/       Independent feature modules
+// --------------------------------------------------------
 
 import "../sass/main.scss";
 
-// == 1. Base Global ==
-// Global scripts, helpers, and utility functions (e.g., globals, formatters)
-import "./base/global.js";
+// MODULE IMPORTS
+// --------------------------------------------------------
+// 1. Base
 
-// == 2. Vendor (Libs) ==
-// Configuration and initialization for third-party libraries (e.g., Swiper, GSAP)
+// 2. Components
 
-// == 3. Components ==
-// Isolated JavaScript logic for UI components (e.g., menus, modals, tabs)
+// 3. Core
+
+// 4. Integrations
+
+// 5. Modules
+// --------------------------------------------------------
+
+
+// APPLICATION INITIALIZATION
+const initApp = () => {};
+
+
+// DOM READY
+if (document.readyState === "loading") {
+   document.addEventListener("DOMContentLoaded", initApp, {
+      once: true,
+   });
+} else {
+   initApp();
+}

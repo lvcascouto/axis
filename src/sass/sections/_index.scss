@@ -1,8 +1,7 @@
-// ===================================================
-// AXIS ▪︎ SECTIONS (Global & Reusable)
-// Centralized export for all global site sections
-// ===================================================
+// ========================================================
+// AXIS ▪︎ SECTIONS ENTRY POINT
+// Forwards global and reusable section styles.
+// ========================================================
 
 @forward "header";
-// Other global sections
 @forward "footer";

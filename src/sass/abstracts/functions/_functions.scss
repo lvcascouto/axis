@@ -3,40 +3,41 @@
 @use "sass:math";
 @use "sass:color";
 
-// ===================================================
+// ========================================================
 // AXIS ▪︎ CORE FUNCTIONS
-// ===================================================
+// Provides reusable helpers for tokens, units and colors
+// ========================================================
 
-// == Breakpoints ==
+// BREAKPOINT LOOKUP
 @function bp($size) {
-  @if not map.has-key(token.$breakpoints, $size) {
-    @error "AXIS: Breakpoint '#{$size}' not found.";
-  }
-  @return map.get(token.$breakpoints, $size);
+   @if not map.has-key(token.$breakpoints, $size) {
+      @error "AXIS: Breakpoint '#{$size}' not found.";
+   }
+   @return map.get(token.$breakpoints, $size);
 }
 
-// == Z-Index Layers ==
+// Z-INDEX LAYER LOOKUP
 @function z($layer) {
-  @if not map.has-key(token.$z-layers, $layer) {
-    @error "AXIS: Layer '#{$layer}' not found.";
-  }
-  @return map.get(token.$z-layers, $layer);
+   @if not map.has-key(token.$z-layers, $layer) {
+      @error "AXIS: Layer '#{$layer}' not found.";
+   }
+   @return map.get(token.$z-layers, $layer);
 }
 
-// == PX to REM Converter ==
+// PX TO REM CONVERSION
 @function rem($pixel) {
-  @if math.is-unitless($pixel) {
-    @return math.div($pixel, 16) * 1rem;
-  } @else {
-    @error "AXIS: The rem() function accepts only unitless integers (e.g., 16, 24).";
-  }
+   @if math.is-unitless($pixel) {
+      @return math.div($pixel, 16) * 1rem;
+   } @else {
+      @error "AXIS: The rem() function accepts only unitless values (e.g., 16, 24).";
+   }
 }
 
-// == Color Manipulation Helpers ==
+// COLOR MANIPULATION
 @function color-dark($color, $amount) {
-  @return color.scale($color, $lightness: -$amount);
+   @return color.scale($color, $lightness: -$amount);
 }
 
 @function color-light($color, $amount) {
-  @return color.scale($color, $lightness: $amount);
+   @return color.scale($color, $lightness: $amount);
 }

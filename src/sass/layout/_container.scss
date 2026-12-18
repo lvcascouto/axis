@@ -1,21 +1,24 @@
 @use "../abstracts/tokens" as token;
 @use "../abstracts/mixins" as mix;
 
-// ===================================================
+// ========================================================
 // AXIS ▪︎ CONTAINER SYSTEM (Structural Layout)
-// Control horizontal flow and max-width constraints
-// ===================================================
+// Defines content width and horizontal spacing constraints
+// ========================================================
+
+// BASE CONTAINER
+// --------------------------------------------------------
 // Naming:
 // .container
 // .container-{size}
-// ===================================================
-
-// == Default Container ==
-.container { @include mix.container(); }
+// --------------------------------------------------------
+.container {
+   @include mix.container();
+}
 
 // Size Variants
 @each $name, $size in token.$container-sizes {
-  .container-#{$name} {
-    @include mix.container($size);
-  }
+   .container-#{$name} {
+      @include mix.container($size);
+   }
 }
